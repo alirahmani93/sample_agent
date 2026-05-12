@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+
+Always:
+- use type hints
+- write tests
+- avoid business logic in routes
