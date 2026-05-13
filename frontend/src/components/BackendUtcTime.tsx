@@ -7,10 +7,15 @@ function formatUtcLabel(iso: string): string {
   if (Number.isNaN(date.getTime())) {
     return iso;
   }
+  // dateStyle/timeStyle cannot be combined with timeZoneName per Intl rules; use explicit fields.
   return new Intl.DateTimeFormat(undefined, {
     timeZone: "UTC",
-    dateStyle: "medium",
-    timeStyle: "long",
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "numeric",
+    second: "numeric",
     timeZoneName: "short",
   }).format(date);
 }

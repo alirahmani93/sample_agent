@@ -1,0 +1,5 @@
+- [Architecture Overview](architecture.md) — SPA with React frontend and FastAPI backend, UTC timestamps
+- [Coding Standards](coding_standards.md) — Python 3.12 with type hints, TypeScript strict mode
+- [Business Context](business_context.md) — Demo app showing local time + UTC backend timestamp
+- [Backend Agent Profile](backend_agent.md) — Senior backend engineer, FastAPI/pytest expertise
+- [Frontend Agent Profile](frontend_agent.md) — Senior frontend engineer, React/TypeScript expertise
