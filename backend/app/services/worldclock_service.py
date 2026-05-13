@@ -5,14 +5,16 @@ from app.schemas.time import WorldClockCity, WorldClockResponse
 
 # Define cities with their timezones
 CITIES = [
-    ("New York", "America/New_York"),
-    ("London", "Europe/London"),
-    ("Tokyo", "Asia/Tokyo"),
-    ("Sydney", "Australia/Sydney"),
+    ("Tehran", "Asia/Tehran"),
+    ("Muscat", "Asia/Muscat"),
     ("Dubai", "Asia/Dubai"),
-    ("Singapore", "Asia/Singapore"),
-    ("Mumbai", "Asia/Kolkata"),
-    ("São Paulo", "America/Sao_Paulo"),
+    ("Istanbul", "Asia/Istanbul"),
+    ("Jerusalem", "Asia/Jerusalem"),
+    ("Baghdad", "Asia/Baghdad"),
+    ("Kuala Lumpur", "Asia/Kuala Lumpur"),
+    ("Kuching", "Asia/Kuching"),
+    ("New York", "America/New_York"),
+    ("Tokyo", "Asia/Tokyo"),
 ]
 
 
